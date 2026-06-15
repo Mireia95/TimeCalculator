@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+:root {
+    --SG-colorPrimary: #5c78de;
+    --SG-colorBorder: #5E5E5E;
+    --SG-colorBG: #121212;
+    --SG-colorBGShots: #09090B;
+}
+
+
+main {
+    min-height: 100svh;
+    padding: 50px 100px;
+    display: flex;
+    flex-direction: column;
+    background:var(--SG-colorBG);
+    color: white;
+}
+
+h1 {
+ text-align: center;
+ font-size: 40px;
+ margin-bottom: 30px;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+button {
+    cursor: pointer;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 8px;
+}
+
+main > h3 {
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+#projects {
+    width: 100%;
+    min-height: 500px;
+}
+
+#formData {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+#formData > div {
+    margin-bottom: 30px;
+}
+
+#formData > button {
+    color: white;
+    background-color: var(--SG-colorPrimary);  
+}
+
+
+
+.project {
+    background-color: var(--SG-colorBGShots);
+    padding: 50px;
+}
+
+.project > h3 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* shots */
+.shots {
+
+ display: flex;
+ justify-content: flex-start;
+ align-items:stretch;
+ flex-wrap: wrap;
+
+}
+
+.shot {
+    margin-bottom: 100px;
+    margin-right: 200px;
+    border-left: 1px solid var(--SG-colorPrimary);
+    padding: 30px;
+    width: 300px;
+}
+
+
+
+/* shotCode div */
+.shotCode {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.shotCode > p {
+ font-size: 16px;
+}
+
+.shotCode > article {
+    border-radius: 8px;
+    width: 200px;
+    overflow: hidden;
+}
+
+.shotCode > article > img {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    object-fit: contain;
+    
+
+}
+.shotCode > article > h4 {
+    padding: 5px 20px;
+    font-weight: 500;
+    color: white;
+    background-color: var(--SG-colorPrimary);
+    text-align: center;
+}
+
+/* div de la task */
+.divField {
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.divField > input {
+    padding: 10px 15px;
+    border-radius: 8px;
+    background-color: transparent;
+    border: 1px solid var(--SG-colorBorder);
+    color: white;
+}
+
+
+.popup {
+    width: 400px;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: aliceblue;
+    color: black;
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.popup > p {
+    font-size: 14px;
+}
+
+.popup > .pError {
+    color: rgb(154, 10, 10);
+}
+
+.popup > button {
+    width: 100px;
+    background-color: var(--SG-colorPrimary);
+    color: white;
+}
+
